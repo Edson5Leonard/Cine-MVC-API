@@ -1,0 +1,82 @@
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\appsettings.Development.json
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\appsettings.json
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.staticwebassets.runtime.json
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.staticwebassets.endpoints.json
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.exe
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.deps.json
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.runtimeconfig.json
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.dll
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.pdb
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.AssemblyInfoInputs.cache
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.AssemblyInfo.cs
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.csproj.CoreCompileInputs.cache
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.MvcApplicationPartsAssemblyInfo.cache
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.RazorAssemblyInfo.cache
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.RazorAssemblyInfo.cs
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\scopedcss\bundle\TareaCine.styles.css
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\scopedcss\projectbundle\TareaCine.bundle.scp.css
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.build.json
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.development.json
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.dll
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\refint\TareaCine.dll
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.pdb
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.genruntimeconfig.cache
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\ref\TareaCine.dll
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Tarea VS\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.csproj.AssemblyReference.cache
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.csproj.Up2Date
+C:\Tarea VS\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\appsettings.Development.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.staticwebassets.endpoints.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\appsettings.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.staticwebassets.runtime.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.exe
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.deps.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.runtimeconfig.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.dll
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\TareaCine.pdb
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\System.Data.SqlClient.dll
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.csproj.AssemblyReference.cache
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.GeneratedMSBuildEditorConfig.editorconfig
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.AssemblyInfoInputs.cache
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.AssemblyInfo.cs
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.csproj.CoreCompileInputs.cache
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.MvcApplicationPartsAssemblyInfo.cache
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.RazorAssemblyInfo.cache
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.RazorAssemblyInfo.cs
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\scopedcss\bundle\TareaCine.styles.css
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\scopedcss\projectbundle\TareaCine.bundle.scp.css
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.build.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.development.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.csproj.Up2Date
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.dll
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\refint\TareaCine.dll
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.pdb
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\TareaCine.genruntimeconfig.cache
+D:\Edson\Autoestudio\Quiton ciclo\SEMINARIO 2\Tarea 05\TareaCine\TareaCine\obj\Debug\net8.0\ref\TareaCine.dll

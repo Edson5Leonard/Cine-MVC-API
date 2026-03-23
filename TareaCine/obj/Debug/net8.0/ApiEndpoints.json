@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "TareaCine.Controllers.SistemaApiController",
+    "Method": "GetCines",
+    "RelativePath": "api/SistemaApi/cines",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TareaCine.Controllers.SistemaApiController",
+    "Method": "GetPelicula",
+    "RelativePath": "api/SistemaApi/pelicula/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TareaCine.Controllers.SistemaApiController",
+    "Method": "GetPeliculas",
+    "RelativePath": "api/SistemaApi/peliculas/{idEstado}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idEstado",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
