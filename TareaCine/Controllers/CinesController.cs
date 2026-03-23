@@ -1,36 +1,49 @@
 using Microsoft.AspNetCore.Mvc;
-using TareaCine.Data;
+using System.Text.Json;
 using TareaCine.Models;
 
 namespace TareaCine.Controllers
 {
     public class CinesController : Controller
     {
-        private readonly CineRepository _repo;
+        private readonly IHttpClientFactory _clientFactory;
 
-        public CinesController(IConfiguration config)
+        public CinesController(IHttpClientFactory clientFactory)
         {
-            var stringConexion = config.GetConnectionString("CineGlobal_Conn");
-            _repo = new CineRepository(stringConexion);
+            _clientFactory = clientFactory;
         }
 
-        public IActionResult Index()
-        {
-            var sedes = _repo.ListarSedes();
-            return View(sedes);
-        }
+        private string GetBaseUrl() => $"{Request.Scheme}://{Request.Host}/api/SistemaApi";
 
-        public IActionResult Detalle(int id)
+        // Listado de cines
+        public async Task<IActionResult> Index()
         {
-            var viewModel = new CineViewModel
+            var client = _clientFactory.CreateClient();
+            var response = await client.GetAsync($"{GetBaseUrl()}/cines");
+
+            if (response.IsSuccessStatusCode)
             {
-                Cine = _repo.ObtenerSede(id),
-                Tarifas = _repo.ListarCostos(id),
-                Peliculas = _repo.ListarFunciones(id)
-            };
+                var json = await response.Content.ReadAsStringAsync();
+                var cines = JsonSerializer.Deserialize<List<Cine>>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+                return View(cines);
+            }
+            return View(new List<Cine>());
+        }
 
-            if (viewModel.Cine == null) return NotFound();
-            return View(viewModel);
+        // Ficha del cine (Tarifas y Películas)
+        public async Task<IActionResult> Detalle(int id)
+        {
+            var client = _clientFactory.CreateClient();
+            // Llamada al endpoint compuesto de la API
+            var response = await client.GetAsync($"{GetBaseUrl()}/cine-detalle/{id}");
+
+            if (response.IsSuccessStatusCode)
+            {
+                var json = await response.Content.ReadAsStringAsync();
+                var model = JsonSerializer.Deserialize<CineViewModel>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+                return View(model);
+            }
+            return NotFound();
         }
     }
 }

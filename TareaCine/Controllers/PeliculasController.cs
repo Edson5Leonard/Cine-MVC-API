@@ -1,36 +1,31 @@
 using Microsoft.AspNetCore.Mvc;
-using TareaCine.Data;
+using System.Text.Json;
+using TareaCine.Models;
 
-namespace TareaCine.Controllers
+public class PeliculasController : Controller
 {
-    // Solo debe existir UNA clase con este nombre en todo el proyecto
-    public class PeliculasController : Controller
+    private readonly IHttpClientFactory _factory;
+    public PeliculasController(IHttpClientFactory factory) => _factory = factory;
+
+    private string BaseUrl => $"{Request.Scheme}://{Request.Host}/api/SistemaApi";
+
+    public async Task<IActionResult> Index(string id = "cartelera")
     {
-        private readonly CineRepository _manager;
+        int estado = (id == "cartelera") ? 1 : 2;
+        var client = _factory.CreateClient();
+        var response = await client.GetAsync($"{BaseUrl}/peliculas/{estado}");
+        var json = await response.Content.ReadAsStringAsync();
+        var model = JsonSerializer.Deserialize<List<Pelicula>>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+        return View(model);
+    }
 
-        public PeliculasController(IConfiguration config)
-        {
-            // Usamos la nueva clave de conexión que pusimos en appsettings.json
-            var cadena = config.GetConnectionString("CineGlobal_Conn");
-            _manager = new CineRepository(cadena);
-        }
-
-        // Listado de cartelera o estrenos
-        public IActionResult Index(string id = "cartelera")
-        {
-            int tipoStatus = (id == "cartelera") ? 1 : 2;
-            ViewData["Title"] = (id == "cartelera") ? "Cartelera Vigente" : "Próximos Lanzamientos";
-
-            var listado = _manager.ConsultarCartelera(tipoStatus);
-            return View(listado);
-        }
-
-        // Detalle de una sola película (antes estaba en el otro archivo)
-        public IActionResult Detalle(int id)
-        {
-            var p = _manager.ObtenerFichaTecnica(id);
-            if (p == null) return NotFound();
-            return View(p);
-        }
+    public async Task<IActionResult> Detalle(int id)
+    {
+        var client = _factory.CreateClient();
+        var response = await client.GetAsync($"{BaseUrl}/pelicula/{id}");
+        if (!response.IsSuccessStatusCode) return NotFound();
+        var json = await response.Content.ReadAsStringAsync();
+        var model = JsonSerializer.Deserialize<Pelicula>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+        return View(model); // <--- Busca Views/Peliculas/Detalle.cshtml
     }
 }

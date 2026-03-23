@@ -1,14 +1,16 @@
 @model TareaCine.Models.Pelicula
 @{
-    ViewData["Title"] = Model?.Titulo ?? "Película";
+    ViewData["Title"] = Model?.Titulo ?? "Detalle de Película";
 }
 
-<br/><h1>Cartelera</h1><br/>
+<br />
+<h1>Ficha Técnica</h1>
+<br />
 <div class="contenido-pelicula">
     <div class="datos-pelicula">
         <h2>@Model.Titulo</h2>
         <p>@Model.Sinopsis</p>
-        <br/>
+        <br />
         <div class="tabla">
             <div class="fila">
                 <div class="celda-titulo">Título Original :</div>
@@ -32,7 +34,7 @@
             </div>
         </div>
     </div>
-    <img src="~/img/pelicula/@(Model.id).jpg" width="160" height="226" alt="@Model.Titulo"/><br/><br/>
+    <img src="~/img/pelicula/@(Model.id).jpg" width="160" height="226" alt="@Model.Titulo" /><br /><br />
 </div>
 <div class="pelicula-video">
     <embed src="https://www.youtube.com/v/@Model.Link" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="580" height="400">

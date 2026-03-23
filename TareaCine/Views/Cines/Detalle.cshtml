@@ -1,0 +1,37 @@
+﻿@model TareaCine.Models.CineViewModel
+@{
+    ViewData["Title"] = "Detalle del Cine";
+}
+
+<br />
+<h1>@Model.Cine.RazonSocial</h1>
+<br />
+<div class="contenido-cine">
+    <div class="datos-cine">
+        <p>@Model.Cine.Direccion - @Model.Cine.Detalle</p>
+        <p>Teléfono: @Model.Cine.Telefonos</p>
+        <br />
+
+        <div class="tabla">
+            @foreach (var tarifa in Model.Tarifas)
+            {
+                <div class="fila">
+                    <div class="celda-titulo">@tarifa.DiasSemana</div>
+                    <div class="celda">@tarifa.Precio</div>
+                </div>
+            }
+        </div>
+
+        <div class="tabla">
+            @for (int i = 0; i < Model.Peliculas.Count; i++)
+            {
+                var pelicula = Model.Peliculas[i];
+                <div class="@(i % 2 == 0 ? "fila" : "fila-impar")">
+                    <div class="celda-titulo">@pelicula.Titulo</div>
+                    <div class="celda">@pelicula.Horarios</div>
+                </div>
+            }
+        </div>
+    </div>
+    <img src="~/img/cine/@(Model.Cine.id).1.jpg" width="227" height="170" alt="Imagen del cine" />
+</div>
