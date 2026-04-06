@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TareaCine")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ed50f899fa3797d2acb21bd8dd22e3048b25f41b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a83bc8430f3b9d1d94e03567941856dda6c56abb")]
 [assembly: System.Reflection.AssemblyProductAttribute("TareaCine")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TareaCine")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
