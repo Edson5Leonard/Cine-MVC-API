@@ -5,6 +5,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
 using Microsoft.SqlServer.Server;
 using TareaCine.Data;
+using TareaCine.Models;
 
 namespace FunctionCineStar
 {
@@ -23,7 +24,7 @@ namespace FunctionCineStar
 
         
 
-        [Function("GetPeliculas")] // <--- DEBE SER [Function], NO [FunctionName]
+        [Function("GetPeliculas")] 
         public IActionResult GetPeliculas(
             [HttpTrigger(AuthorizationLevel.Anonymous, "get", Route = "peliculas/{idEstado}")] HttpRequest req,
             int idEstado)
@@ -47,9 +48,44 @@ namespace FunctionCineStar
             return new OkObjectResult(model);
         }
 
-        
-        
 
-        
+        [Function("GetPeliculaById")]
+        public IActionResult GetPeliculaById(
+            [HttpTrigger(AuthorizationLevel.Anonymous, "get", Route = "peliculas/{id}")] HttpRequest req,
+            int id)
+        {
+            var peliculas = cineRepositor.ConsultarCartelera(0); 
+            var pelicula = peliculas.FirstOrDefault(p => p.id == id);
+            if (pelicula == null)
+            {
+                return new NotFoundObjectResult("Pelicula no encontrada");
+            }
+            return new OkObjectResult(pelicula);
+        }
+
+        [Function("GetCualquiera")]
+        public static IActionResult GetCualquiera(
+        [HttpTrigger(AuthorizationLevel.Anonymous, "get", Route = "cualquiera")] HttpRequest req,
+        ILogger log)
+        {
+            log.LogInformation("Leyendo cualquier cosa desde la consulta.");
+            string valor = req.Query["valor"];
+            if (string.IsNullOrEmpty(valor))
+            {
+                return new BadRequestObjectResult("Por favor envía un texto con ?valor=algo");
+            }
+            return new OkObjectResult(new { mensaje = "Esto es cualquier cosa", valor });
+        }
+
+        [Function("GetCines")]
+        public IActionResult GetCines(
+        [HttpTrigger(AuthorizationLevel.Anonymous, "get", Route = "cines")] HttpRequest req,
+        ILogger log)
+        {
+            log.LogInformation("Obteniendo lista de cines");
+            var cines = cineRepositor.ListarSedes();
+            return new OkObjectResult(cines);
+        }
     }
+
 }

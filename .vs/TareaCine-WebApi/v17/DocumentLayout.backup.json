@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\functioncinestar\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|solutionrelative:functioncinestar\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\functioncinestar\\functioncinestar.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|solutionrelative:functioncinestar\\functioncinestar.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\functioncinestar\\host.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|solutionrelative:functioncinestar\\host.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\functioncinestar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|solutionrelative:functioncinestar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\functioncinestar\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|solutionrelative:functioncinestar\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\functioncinestar\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{65C277E8-3A09-4A8F-83EF-B45CF537CAAE}|FunctionCineStar\\FunctionCineStar.csproj|solutionrelative:functioncinestar\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\tareacine\\views\\cartelera\\listado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|solutionrelative:tareacine\\views\\cartelera\\listado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\tareacine\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|solutionrelative:tareacine\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\tareacine\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|solutionrelative:tareacine\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\tareacine\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|solutionrelative:tareacine\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\tareacine\\views\\home\\ventascorporativas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|solutionrelative:tareacine\\views\\home\\ventascorporativas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\tareacine\\views\\home\\starcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|solutionrelative:tareacine\\views\\home\\starcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\tareacine\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|solutionrelative:tareacine\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\tareacine\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|solutionrelative:tareacine\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|d:\\edson\\autoestudio\\quiton ciclo\\seminario 2\\tarea 05\\tareacine - webapi\\tareacine\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{15CB4C00-4974-4164-B058-5E7A645EDD01}|TareaCine\\TareaCine.csproj|solutionrelative:tareacine\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 919,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\Function1.cs",
+              "RelativeDocumentMoniker": "FunctionCineStar\\Function1.cs",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\Function1.cs",
+              "RelativeToolTip": "FunctionCineStar\\Function1.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAA+wDsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T03:33:07.606Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\Program.cs",
+              "RelativeDocumentMoniker": "FunctionCineStar\\Program.cs",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\Program.cs",
+              "RelativeToolTip": "FunctionCineStar\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T04:11:18.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\.gitignore",
+              "RelativeDocumentMoniker": "FunctionCineStar\\.gitignore",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\.gitignore",
+              "RelativeToolTip": "FunctionCineStar\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-06T05:29:26.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "host.json",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\host.json",
+              "RelativeDocumentMoniker": "FunctionCineStar\\host.json",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\host.json",
+              "RelativeToolTip": "FunctionCineStar\\host.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T05:29:24.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\local.settings.json",
+              "RelativeDocumentMoniker": "FunctionCineStar\\local.settings.json",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\local.settings.json",
+              "RelativeToolTip": "FunctionCineStar\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T05:28:46.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FunctionCineStar.csproj",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\FunctionCineStar.csproj",
+              "RelativeDocumentMoniker": "FunctionCineStar\\FunctionCineStar.csproj",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\FunctionCineStar\\FunctionCineStar.csproj",
+              "RelativeToolTip": "FunctionCineStar\\FunctionCineStar.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T03:50:37.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Listado.cshtml",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Cartelera\\Listado.cshtml",
+              "RelativeDocumentMoniker": "TareaCine\\Views\\Cartelera\\Listado.cshtml",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Cartelera\\Listado.cshtml",
+              "RelativeToolTip": "TareaCine\\Views\\Cartelera\\Listado.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T06:24:51.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TareaCine\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TareaCine\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T15:23:38.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "TareaCine\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "TareaCine\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T15:23:37.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VentasCorporativas.cshtml",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Home\\VentasCorporativas.cshtml",
+              "RelativeDocumentMoniker": "TareaCine\\Views\\Home\\VentasCorporativas.cshtml",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Home\\VentasCorporativas.cshtml",
+              "RelativeToolTip": "TareaCine\\Views\\Home\\VentasCorporativas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T15:23:12.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StarCard.cshtml",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Home\\StarCard.cshtml",
+              "RelativeDocumentMoniker": "TareaCine\\Views\\Home\\StarCard.cshtml",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Home\\StarCard.cshtml",
+              "RelativeToolTip": "TareaCine\\Views\\Home\\StarCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T15:23:09.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "TareaCine\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "TareaCine\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T15:22:48.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TareaCine\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TareaCine\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T15:22:47.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "favicon.ico -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - Icon [32x32, 32 bits, BMP]",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\wwwroot\\favicon.ico",
+              "RelativeDocumentMoniker": "TareaCine\\wwwroot\\favicon.ico",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\wwwroot\\favicon.ico -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - Icon [32x32, 32 bits, BMP]",
+              "RelativeToolTip": "TareaCine\\wwwroot\\favicon.ico -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - Icon [32x32, 32 bits, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-03-19T02:26:45.303Z",
+              "EditorCaption": " -  [Espa\u00F1ol (Espa\u00F1a, alfabetizaci\u00F3n internacional)] - Icon [32x32, 32 bits, BMP]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TareaCine\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Edson\\Autoestudio\\Quiton ciclo\\SEMINARIO 2\\Tarea 05\\TareaCine - WebApi\\TareaCine\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TareaCine\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T02:23:10.523Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 810,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

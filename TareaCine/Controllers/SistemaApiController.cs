@@ -31,6 +31,7 @@ public class SistemaApiController : ControllerBase
             Cine = _repository.ListarSedes().FirstOrDefault(c => c.id == id),
             Tarifas = _repository.ListarCostos(id),
             Peliculas = _repository.ListarFunciones(id)
+
         };
         return Ok(model);
     }
